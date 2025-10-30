@@ -1,0 +1,296 @@
+[25-May-2025 13:34:27 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 's.department' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT s....')
+#1 C:\xampp\htdocs\sms11\teacher\dashboard.php(53): Database->prepare('\r\n    SELECT s....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:36:15 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 95
+[25-May-2025 13:36:16 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 95
+[25-May-2025 13:37:37 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'department' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('SELECT id, depa...')
+#1 C:\xampp\htdocs\sms11\teacher\students.php(17): Database->prepare('SELECT id, depa...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:38:54 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'applied_at' in 'order clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT * ...')
+#1 C:\xampp\htdocs\sms11\teacher\leave-request.php(100): Database->prepare('\r\n    SELECT * ...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:40:35 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'department' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('SELECT id, depa...')
+#1 C:\xampp\htdocs\sms11\teacher\manage-attendance.php(17): Database->prepare('SELECT id, depa...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:41:52 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\teacher\profile.php on line 190
+[25-May-2025 13:42:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'department' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('SELECT id, depa...')
+#1 C:\xampp\htdocs\sms11\teacher\manage-marks.php(17): Database->prepare('SELECT id, depa...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:44:16 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\teacher\profile.php on line 190
+[25-May-2025 14:00:38 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:00:40 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:00:59 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:00:59 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:00:59 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:02:42 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:02:42 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:02:42 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 212
+[25-May-2025 14:04:19 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:19 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:20 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:20 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:20 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:22 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:04:22 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 255
+[25-May-2025 14:07:51 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 257
+[25-May-2025 14:07:51 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 257
+[25-May-2025 14:07:51 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\sms11\teacher\profile.php on line 257
+[25-May-2025 22:56:32 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:56:32 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:56:48 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:56:48 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:57:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:57:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:57:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:57:19 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:57:19 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:59:43 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:59:43 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 22:59:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 22:59:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:05 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:05 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:20 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:20 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:24 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:24 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:29 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:29 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:33 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:33 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:42 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:42 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:00:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:00:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:01:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:01:12 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:02:13 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:02:13 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[25-May-2025 23:02:20 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[25-May-2025 23:02:20 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:15:02 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:15:02 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:15:10 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:15:10 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:19:50 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\teacher\manage-attendance.php(74): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[26-May-2025 13:20:18 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\teacher\manage-attendance.php(74): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[26-May-2025 13:20:18 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\teacher\manage-attendance.php(74): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[26-May-2025 13:20:18 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\teacher\manage-attendance.php(74): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[26-May-2025 13:21:47 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:21:47 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:24:43 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:24:43 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:24:45 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:24:45 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:24:45 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:24:45 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:24:55 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:24:55 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:25:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:25:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:25:04 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:25:04 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:25:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:25:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:25:25 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:25:25 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:27:05 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:27:05 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:27:10 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:27:10 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[26-May-2025 13:27:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[26-May-2025 13:27:14 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:53:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:53:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:53:33 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:53:33 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:53:38 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:53:38 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:53:46 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:53:46 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:54:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:54:00 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:54:29 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:54:29 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:54:49 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:54:49 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 09:54:54 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 09:54:54 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:05:53 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:05:53 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:06:23 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:06:23 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:06:25 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:06:25 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:06:34 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:06:34 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:07:51 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:07:51 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:07:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:07:56 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[27-May-2025 10:39:22 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 194
+[27-May-2025 10:39:22 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms11\teacher\dashboard.php on line 198
+[12-Jun-2025 15:06:10 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'ts.is_active' in 'where clause' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\dashboard.php(53): Database->prepare('\n    SELECT s.i...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 194
+[12-Jun-2025 15:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 198
+[12-Jun-2025 15:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 194
+[12-Jun-2025 15:08:17 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 198
+[12-Jun-2025 15:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 194
+[12-Jun-2025 15:09:06 Asia/Kolkata] PHP Warning:  Undefined array key "class_id" in C:\xampp\htdocs\sms13\teacher\dashboard.php on line 198
+[12-Jun-2025 15:09:56 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'ts.is_active' in 'where clause' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\manage-marks.php(53): Database->prepare('\n    SELECT s.*...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:12:23 Asia/Kolkata] PHP Warning:  Undefined array key "teacher_id" in C:\xampp\htdocs\sms13\teacher\profile.php on line 177
+[12-Jun-2025 15:12:23 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 188
+[12-Jun-2025 15:12:23 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:12:23 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:39:47 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.status' in 'where clause' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\manage-marks.php(74): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:40:47 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.roll_number' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\students.php(63): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:42:04 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.roll_number' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\students.php(63): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:42:04 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.roll_number' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\students.php(63): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:42:51 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.roll_number' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\students.php(63): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:42:51 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.roll_number' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\teacher\students.php(63): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:47:09 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:47:09 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:47:09 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:47:15 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:47:15 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:17 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:17 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:17 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:47 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:47 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:48 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:48 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:48:49 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function getResultBadgeClass() in C:\xampp\htdocs\sms13\teacher\students.php:181
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\sms13\teacher\students.php on line 181
+[12-Jun-2025 15:50:09 Asia/Kolkata] PHP Warning:  Undefined array key "teacher_id" in C:\xampp\htdocs\sms13\teacher\profile.php on line 177
+[12-Jun-2025 15:50:09 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 188
+[12-Jun-2025 15:50:09 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:50:09 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "teacher_id" in C:\xampp\htdocs\sms13\teacher\profile.php on line 177
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 188
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "teacher_id" in C:\xampp\htdocs\sms13\teacher\profile.php on line 177
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 188
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "teacher_id" in C:\xampp\htdocs\sms13\teacher\profile.php on line 177
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 188
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:52:39 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:57:55 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:57:55 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267
+[12-Jun-2025 15:57:55 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 266
+[12-Jun-2025 15:57:55 Asia/Kolkata] PHP Warning:  Undefined array key "experience" in C:\xampp\htdocs\sms13\teacher\profile.php on line 267

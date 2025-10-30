@@ -1,0 +1,13 @@
+[24-May-2025 20:19:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'id' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('SELECT id, user...')
+#1 C:\xampp\htdocs\sms11\login.php(51): Database->prepare('SELECT id, user...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[03-Jun-2025 14:10:43 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\sms12\login.php on line 38
+[03-Jun-2025 14:15:25 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\sms12\login.php on line 38
+[03-Jun-2025 14:17:11 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/1130): Host 'localhost' is not allowed to connect to this MariaDB server in C:\xampp\htdocs\sms12\login.php on line 38
+[16-Aug-2025 09:41:21 Asia/Kolkata] PHP Warning:  mysqli::__construct(): Error while reading greeting packet. PID=12596 in C:\xampp\htdocs\sms13\includes\db.php on line 10
+[16-Aug-2025 09:41:21 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/2006): MySQL server has gone away in C:\xampp\htdocs\sms13\includes\db.php on line 10
+[16-Aug-2025 09:41:25 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/2002): No connection could be made because the target machine actively refused it in C:\xampp\htdocs\sms13\includes\db.php on line 10
+[22-Oct-2025 10:19:17 Asia/Kolkata] PHP Warning:  mysqli::__construct(): (HY000/1049): Unknown database 'sms13' in C:\xampp\htdocs\sms13\login.php on line 38

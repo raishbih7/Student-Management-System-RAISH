@@ -1,0 +1,297 @@
+[17-May-2025 12:45:43 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:45:43 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:45:43 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:47:06 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:47:06 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:48:35 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:48:36 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:48:36 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:48:36 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:48:36 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:49:28 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:49:28 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:49:28 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[17-May-2025 12:49:47 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Table 'sms11.student_leaves' doesn't exist in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\dashboard.php(325): Database->prepare('\r\n             ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[24-May-2025 11:32:34 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[24-May-2025 11:32:54 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[24-May-2025 11:46:00 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:46:00 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:46:00 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.student_id' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:21 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:47:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'a.subject_id' in 'on clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT a....')
+#1 C:\xampp\htdocs\sms11\student\attendance.php(35): Database->prepare('\r\n    SELECT a....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[24-May-2025 11:52:49 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[24-May-2025 11:53:00 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[24-May-2025 11:53:04 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[25-May-2025 13:17:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.semester' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n    SELECT m....')
+#1 C:\xampp\htdocs\sms11\student\dashboard.php(53): Database->prepare('\r\n    SELECT m....')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\student\dashboard.php on line 120
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 120
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "due_amount" in C:\xampp\htdocs\sms11\student\dashboard.php on line 143
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\sms11\student\dashboard.php on line 143
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 194
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.semester' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n            SE...')
+#1 C:\xampp\htdocs\sms11\student\dashboard.php(198): Database->prepare('\n            SE...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\student\dashboard.php on line 120
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 120
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "due_amount" in C:\xampp\htdocs\sms11\student\dashboard.php on line 143
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\sms11\student\dashboard.php on line 143
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 194
+[25-May-2025 13:19:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.semester' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n            SE...')
+#1 C:\xampp\htdocs\sms11\student\dashboard.php(198): Database->prepare('\n            SE...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:19:46 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 242
+[25-May-2025 13:19:46 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n             ...')
+#1 C:\xampp\htdocs\sms11\student\dashboard.php(625): Database->prepare('\r\n             ...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:19:46 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\dashboard.php on line 242
+[25-May-2025 13:19:46 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'm.semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\r\n             ...')
+#1 C:\xampp\htdocs\sms11\student\dashboard.php(625): Database->prepare('\r\n             ...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:22:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('SELECT id, seme...')
+#1 C:\xampp\htdocs\sms11\student\marks.php(17): Database->prepare('SELECT id, seme...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:23:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT DIS...')
+#1 C:\xampp\htdocs\sms11\student\marks.php(49): Database->prepare('\n    SELECT DIS...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:23:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT DIS...')
+#1 C:\xampp\htdocs\sms11\student\marks.php(49): Database->prepare('\n    SELECT DIS...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:23:23 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'semester' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT DIS...')
+#1 C:\xampp\htdocs\sms11\student\marks.php(49): Database->prepare('\n    SELECT DIS...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\student\profile.php on line 146
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\profile.php on line 147
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "session" in C:\xampp\htdocs\sms11\student\profile.php on line 148
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in C:\xampp\htdocs\sms11\student\profile.php on line 197
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\sms11\student\profile.php on line 197
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 203
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 206
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 248
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 251
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 260
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 263
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "department" in C:\xampp\htdocs\sms11\student\profile.php on line 278
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "session" in C:\xampp\htdocs\sms11\student\profile.php on line 283
+[25-May-2025 13:24:21 Asia/Kolkata] PHP Warning:  Undefined array key "semester" in C:\xampp\htdocs\sms11\student\profile.php on line 288
+[25-May-2025 13:25:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'c.session' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT c.i...')
+#1 C:\xampp\htdocs\sms11\student\profile.php(99): Database->prepare('\n    SELECT c.i...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:25:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'c.session' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT c.i...')
+#1 C:\xampp\htdocs\sms11\student\profile.php(99): Database->prepare('\n    SELECT c.i...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:25:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'c.session' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT c.i...')
+#1 C:\xampp\htdocs\sms11\student\profile.php(99): Database->prepare('\n    SELECT c.i...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:26:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'c.session' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT c.i...')
+#1 C:\xampp\htdocs\sms11\student\profile.php(99): Database->prepare('\n    SELECT c.i...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:26:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'c.session' in 'field list' in C:\xampp\htdocs\sms11\includes\db.php:42
+Stack trace:
+#0 C:\xampp\htdocs\sms11\includes\db.php(42): mysqli->prepare('\n    SELECT c.i...')
+#1 C:\xampp\htdocs\sms11\student\profile.php(99): Database->prepare('\n    SELECT c.i...')
+#2 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 42
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 226
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 229
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 271
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 274
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 283
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 286
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 226
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 229
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 271
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 274
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 283
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 286
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in C:\xampp\htdocs\sms11\student\profile.php on line 220
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 226
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "father_name" in C:\xampp\htdocs\sms11\student\profile.php on line 229
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 271
+[25-May-2025 13:27:20 Asia/Kolkata] PHP Warning:  Undefined array key "current_address" in C:\xampp\htdocs\sms11\student\profile.php on line 274
+[25-May-2025 13:27:21 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 283
+[25-May-2025 13:27:21 Asia/Kolkata] PHP Warning:  Undefined array key "permanent_address" in C:\xampp\htdocs\sms11\student\profile.php on line 286
+[26-May-2025 13:09:09 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[26-May-2025 13:10:17 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[26-May-2025 13:10:23 Asia/Kolkata] PHP Warning:  Undefined array key "marked_by" in C:\xampp\htdocs\sms11\student\attendance_detail.php on line 434
+[27-May-2025 10:34:20 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'field_name' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\profile.php(37): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[27-May-2025 10:34:28 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'field_name' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\profile.php(37): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[27-May-2025 10:34:52 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'field_name' in 'where clause' in C:\xampp\htdocs\sms11\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms11\student\profile.php(37): Database->prepare('\n        SELECT...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms11\includes\db.php on line 44
+[12-Jun-2025 15:13:02 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'sc.status' in 'on clause' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\student\dashboard.php(17): Database->prepare('\n    SELECT \n  ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
+[12-Jun-2025 15:27:31 Asia/Kolkata] PHP Fatal error:  Uncaught Exception: Prepare failed: Unknown column 'semester' in 'field list' in C:\xampp\htdocs\sms13\includes\db.php:44
+Stack trace:
+#0 C:\xampp\htdocs\sms13\student\exam_results.php(35): Database->prepare('\r\n    SELECT DI...')
+#1 {main}
+  thrown in C:\xampp\htdocs\sms13\includes\db.php on line 44
